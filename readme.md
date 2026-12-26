@@ -33,7 +33,7 @@ Welcome to my GitHub profile! I am a final-year Public Administration student pa
 ---
 
 ### 🌐 Connect With Me
-- 📧 **Email:** [Alamat Email Anda]@gmail.com
+- 📧 **Email:** shuail.pdf@gmail.com
 - 💼 **LinkedIn:** [Pautan LinkedIn Anda] *(Jika ada)*
 
 ---
