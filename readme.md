@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I am a final-year Public Administration student pa
 ---
 
 ### 🎓 Education & Background
-- **Diploma in Public Administration** — Universiti Teknologi MARA (UiTM) Sabah, Kota Kinabalu Campus *(Expected Graduation: 2024/2025)*
+- **Diploma in Public Administration** — Universiti Teknologi MARA (UiTM) Sabah, Kota Kinabalu Campus *(Expected Graduation: 2026/2027)*
 - **Focus Areas:** Public Policy, Organizational Management, Administrative Law, Human Resource Management, and Public Finance.
 
 ---
